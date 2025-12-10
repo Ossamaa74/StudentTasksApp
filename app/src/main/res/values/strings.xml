@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">StudentTasksApp</string>
+    <string name="title_activity_edit_task">EditTaskActivity</string>
+</resources>
